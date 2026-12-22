@@ -254,6 +254,7 @@
           <h2 class="text-lg font-bold text-gray-900">Penyimpanan &amp; Retensi Data</h2>
         </div>
         <p class="text-sm text-gray-600 leading-relaxed">Data sesi ujian disimpan di server yang dikelola oleh lembaga penyelenggara. Periode retensi ditentukan oleh kebijakan masing-masing lembaga. Data cache lokal di perangkat peserta (berupa token autentikasi) dihapus otomatis saat peserta keluar dari aplikasi.</p>
+        <p class="text-sm text-gray-600 leading-relaxed mt-3"><b>Salinan cadangan ke Google Drive (opsional).</b> Administrator lembaga dapat menghubungkan akun Google miliknya agar berkas cadangan (database dan berkas unggahan) disalin otomatis ke Google Drive akun tersebut. Fitur ini hanya meminta izin <code>https://www.googleapis.com/auth/drive.file</code>, sehingga aplikasi hanya dapat membuat, membaca, dan menghapus file serta folder yang dibuatnya sendiri, dan tidak dapat melihat isi Google Drive lainnya. Selain itu aplikasi hanya membaca alamat email akun Google untuk ditampilkan kepada administrator. Token akses Google disimpan terenkripsi di server lembaga, tidak dibagikan kepada pihak lain, dan dapat dicabut kapan saja oleh administrator melalui aplikasi atau di myaccount.google.com/connections. Penggunaan data dari Google API mematuhi Google API Services User Data Policy, termasuk ketentuan Limited Use.</p>
       </section>
 
       <!-- Section 9 -->
